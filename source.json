@@ -1,0 +1,23 @@
+{
+  "name": "Brazil · Weather beer hours",
+  "hosts": [
+    "power.larc.nasa.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_weather_beer_hours",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_WEATHER_BEER_HOURS_DAILY.csv",
+          "BR_WEATHER_BEER_HOURS_STATE_DAILY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

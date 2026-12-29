@@ -1,0 +1,268 @@
+{
+  "tournaments": [
+    {
+      "year": 2001,
+      "host": "Colombia",
+      "host_country_boost": false,
+      "note": "Brazil sent reserve squad; eliminated in QF by Honduras",
+      "brazil_matches": [
+        {"date": "2001-07-12", "kickoff_brt": "20:00", "opponent": "Venezuela", "stage": "Group"},
+        {"date": "2001-07-15", "kickoff_brt": "20:00", "opponent": "Peru", "stage": "Group"},
+        {"date": "2001-07-18", "kickoff_brt": "18:00", "opponent": "Paraguay", "stage": "Group"},
+        {"date": "2001-07-22", "kickoff_brt": "18:00", "opponent": "Honduras", "stage": "Quarter-final"}
+      ],
+      "other_match_dates": [
+        {"date": "2001-07-11", "kickoff_brt": "20:00"},
+        {"date": "2001-07-13", "kickoff_brt": "18:00"},
+        {"date": "2001-07-14", "kickoff_brt": "18:00"},
+        {"date": "2001-07-16", "kickoff_brt": "20:00"},
+        {"date": "2001-07-17", "kickoff_brt": "18:00"},
+        {"date": "2001-07-19", "kickoff_brt": "20:00"},
+        {"date": "2001-07-20", "kickoff_brt": "18:00"},
+        {"date": "2001-07-21", "kickoff_brt": "18:00"},
+        {"date": "2001-07-23", "kickoff_brt": "18:00"},
+        {"date": "2001-07-24", "kickoff_brt": "20:00"},
+        {"date": "2001-07-25", "kickoff_brt": "20:00"},
+        {"date": "2001-07-26", "kickoff_brt": "20:00"},
+        {"date": "2001-07-29", "kickoff_brt": "18:00"}
+      ]
+    },
+    {
+      "year": 2004,
+      "host": "Peru",
+      "host_country_boost": false,
+      "note": "Brazil won the tournament",
+      "brazil_matches": [
+        {"date": "2004-07-08", "kickoff_brt": "21:00", "opponent": "Chile", "stage": "Group"},
+        {"date": "2004-07-11", "kickoff_brt": "19:00", "opponent": "Costa Rica", "stage": "Group"},
+        {"date": "2004-07-14", "kickoff_brt": "21:00", "opponent": "Paraguay", "stage": "Group"},
+        {"date": "2004-07-18", "kickoff_brt": "21:00", "opponent": "Mexico", "stage": "Quarter-final"},
+        {"date": "2004-07-21", "kickoff_brt": "21:00", "opponent": "Uruguay", "stage": "Semi-final"},
+        {"date": "2004-07-25", "kickoff_brt": "19:00", "opponent": "Argentina", "stage": "Final"}
+      ],
+      "other_match_dates": [
+        {"date": "2004-07-06", "kickoff_brt": "21:00"},
+        {"date": "2004-07-07", "kickoff_brt": "19:00"},
+        {"date": "2004-07-09", "kickoff_brt": "19:00"},
+        {"date": "2004-07-10", "kickoff_brt": "21:00"},
+        {"date": "2004-07-12", "kickoff_brt": "21:00"},
+        {"date": "2004-07-13", "kickoff_brt": "19:00"},
+        {"date": "2004-07-15", "kickoff_brt": "19:00"},
+        {"date": "2004-07-17", "kickoff_brt": "19:00"},
+        {"date": "2004-07-19", "kickoff_brt": "21:00"},
+        {"date": "2004-07-20", "kickoff_brt": "19:00"},
+        {"date": "2004-07-24", "kickoff_brt": "19:00"}
+      ]
+    },
+    {
+      "year": 2007,
+      "host": "Venezuela",
+      "host_country_boost": false,
+      "note": "Brazil won the tournament",
+      "brazil_matches": [
+        {"date": "2007-06-27", "kickoff_brt": "18:00", "opponent": "Mexico", "stage": "Group"},
+        {"date": "2007-07-01", "kickoff_brt": "20:00", "opponent": "Ecuador", "stage": "Group"},
+        {"date": "2007-07-03", "kickoff_brt": "20:00", "opponent": "Chile", "stage": "Group"},
+        {"date": "2007-07-07", "kickoff_brt": "20:00", "opponent": "Chile", "stage": "Quarter-final"},
+        {"date": "2007-07-11", "kickoff_brt": "18:00", "opponent": "Uruguay", "stage": "Semi-final"},
+        {"date": "2007-07-15", "kickoff_brt": "16:00", "opponent": "Argentina", "stage": "Final"}
+      ],
+      "other_match_dates": [
+        {"date": "2007-06-26", "kickoff_brt": "20:00"},
+        {"date": "2007-06-28", "kickoff_brt": "18:00"},
+        {"date": "2007-06-29", "kickoff_brt": "20:00"},
+        {"date": "2007-06-30", "kickoff_brt": "18:00"},
+        {"date": "2007-07-02", "kickoff_brt": "18:00"},
+        {"date": "2007-07-04", "kickoff_brt": "18:00"},
+        {"date": "2007-07-05", "kickoff_brt": "20:00"},
+        {"date": "2007-07-06", "kickoff_brt": "18:00"},
+        {"date": "2007-07-08", "kickoff_brt": "18:00"},
+        {"date": "2007-07-10", "kickoff_brt": "18:00"},
+        {"date": "2007-07-14", "kickoff_brt": "18:00"}
+      ]
+    },
+    {
+      "year": 2011,
+      "host": "Argentina",
+      "host_country_boost": false,
+      "note": "Brazil eliminated in QF by Paraguay on penalties",
+      "brazil_matches": [
+        {"date": "2011-07-03", "kickoff_brt": "18:30", "opponent": "Venezuela", "stage": "Group"},
+        {"date": "2011-07-09", "kickoff_brt": "21:00", "opponent": "Paraguay", "stage": "Group"},
+        {"date": "2011-07-13", "kickoff_brt": "18:30", "opponent": "Ecuador", "stage": "Group"},
+        {"date": "2011-07-17", "kickoff_brt": "17:00", "opponent": "Paraguay", "stage": "Quarter-final"}
+      ],
+      "other_match_dates": [
+        {"date": "2011-07-01", "kickoff_brt": "21:45"},
+        {"date": "2011-07-02", "kickoff_brt": "18:30"},
+        {"date": "2011-07-04", "kickoff_brt": "18:30"},
+        {"date": "2011-07-05", "kickoff_brt": "21:00"},
+        {"date": "2011-07-07", "kickoff_brt": "18:30"},
+        {"date": "2011-07-08", "kickoff_brt": "18:30"},
+        {"date": "2011-07-10", "kickoff_brt": "18:30"},
+        {"date": "2011-07-11", "kickoff_brt": "21:00"},
+        {"date": "2011-07-12", "kickoff_brt": "18:30"},
+        {"date": "2011-07-13", "kickoff_brt": "21:00"},
+        {"date": "2011-07-16", "kickoff_brt": "17:00"},
+        {"date": "2011-07-18", "kickoff_brt": "21:00"},
+        {"date": "2011-07-19", "kickoff_brt": "21:00"},
+        {"date": "2011-07-20", "kickoff_brt": "21:00"},
+        {"date": "2011-07-24", "kickoff_brt": "18:00"}
+      ]
+    },
+    {
+      "year": 2015,
+      "host": "Chile",
+      "host_country_boost": false,
+      "note": "Brazil eliminated in QF by Paraguay on penalties",
+      "brazil_matches": [
+        {"date": "2015-06-14", "kickoff_brt": "18:30", "opponent": "Peru", "stage": "Group"},
+        {"date": "2015-06-17", "kickoff_brt": "21:30", "opponent": "Colombia", "stage": "Group"},
+        {"date": "2015-06-21", "kickoff_brt": "18:30", "opponent": "Venezuela", "stage": "Group"},
+        {"date": "2015-06-27", "kickoff_brt": "19:30", "opponent": "Paraguay", "stage": "Quarter-final"}
+      ],
+      "other_match_dates": [
+        {"date": "2015-06-11", "kickoff_brt": "22:00"},
+        {"date": "2015-06-12", "kickoff_brt": "18:30"},
+        {"date": "2015-06-13", "kickoff_brt": "18:30"},
+        {"date": "2015-06-15", "kickoff_brt": "18:30"},
+        {"date": "2015-06-16", "kickoff_brt": "18:30"},
+        {"date": "2015-06-18", "kickoff_brt": "18:30"},
+        {"date": "2015-06-19", "kickoff_brt": "21:30"},
+        {"date": "2015-06-20", "kickoff_brt": "18:30"},
+        {"date": "2015-06-22", "kickoff_brt": "18:30"},
+        {"date": "2015-06-25", "kickoff_brt": "18:30"},
+        {"date": "2015-06-26", "kickoff_brt": "19:30"},
+        {"date": "2015-06-28", "kickoff_brt": "18:30"},
+        {"date": "2015-06-29", "kickoff_brt": "21:30"},
+        {"date": "2015-06-30", "kickoff_brt": "21:30"},
+        {"date": "2015-07-04", "kickoff_brt": "21:00"}
+      ]
+    },
+    {
+      "year": 2016,
+      "host": "USA",
+      "host_country_boost": false,
+      "note": "Copa América Centenário. Brazil eliminated in group stage.",
+      "brazil_matches": [
+        {"date": "2016-06-04", "kickoff_brt": "23:00", "opponent": "Ecuador", "stage": "Group"},
+        {"date": "2016-06-08", "kickoff_brt": "21:00", "opponent": "Haiti", "stage": "Group"},
+        {"date": "2016-06-12", "kickoff_brt": "21:00", "opponent": "Peru", "stage": "Group"}
+      ],
+      "other_match_dates": [
+        {"date": "2016-06-03", "kickoff_brt": "23:00"},
+        {"date": "2016-06-04", "kickoff_brt": "20:00"},
+        {"date": "2016-06-06", "kickoff_brt": "21:00"},
+        {"date": "2016-06-07", "kickoff_brt": "20:00"},
+        {"date": "2016-06-08", "kickoff_brt": "21:00"},
+        {"date": "2016-06-10", "kickoff_brt": "20:00"},
+        {"date": "2016-06-11", "kickoff_brt": "20:00"},
+        {"date": "2016-06-12", "kickoff_brt": "20:00"},
+        {"date": "2016-06-14", "kickoff_brt": "20:00"},
+        {"date": "2016-06-16", "kickoff_brt": "21:00"},
+        {"date": "2016-06-17", "kickoff_brt": "21:00"},
+        {"date": "2016-06-18", "kickoff_brt": "21:00"},
+        {"date": "2016-06-19", "kickoff_brt": "21:00"},
+        {"date": "2016-06-21", "kickoff_brt": "22:00"},
+        {"date": "2016-06-22", "kickoff_brt": "22:00"},
+        {"date": "2016-06-25", "kickoff_brt": "22:00"},
+        {"date": "2016-06-26", "kickoff_brt": "21:00"}
+      ]
+    },
+    {
+      "year": 2019,
+      "host": "Brazil",
+      "host_country_boost": true,
+      "note": "Brazil hosted and won. All matches get elevated engagement.",
+      "brazil_matches": [
+        {"date": "2019-06-14", "kickoff_brt": "21:30", "opponent": "Bolivia", "stage": "Group"},
+        {"date": "2019-06-18", "kickoff_brt": "21:30", "opponent": "Venezuela", "stage": "Group"},
+        {"date": "2019-06-22", "kickoff_brt": "16:00", "opponent": "Peru", "stage": "Group"},
+        {"date": "2019-06-27", "kickoff_brt": "21:30", "opponent": "Paraguay", "stage": "Quarter-final"},
+        {"date": "2019-07-02", "kickoff_brt": "21:30", "opponent": "Argentina", "stage": "Semi-final"},
+        {"date": "2019-07-07", "kickoff_brt": "17:00", "opponent": "Peru", "stage": "Final"}
+      ],
+      "other_match_dates": [
+        {"date": "2019-06-15", "kickoff_brt": "16:00"},
+        {"date": "2019-06-16", "kickoff_brt": "18:00"},
+        {"date": "2019-06-17", "kickoff_brt": "18:30"},
+        {"date": "2019-06-19", "kickoff_brt": "18:00"},
+        {"date": "2019-06-20", "kickoff_brt": "18:00"},
+        {"date": "2019-06-21", "kickoff_brt": "21:30"},
+        {"date": "2019-06-23", "kickoff_brt": "16:00"},
+        {"date": "2019-06-24", "kickoff_brt": "18:00"},
+        {"date": "2019-06-25", "kickoff_brt": "21:30"},
+        {"date": "2019-06-28", "kickoff_brt": "16:00"},
+        {"date": "2019-06-29", "kickoff_brt": "16:00"},
+        {"date": "2019-07-01", "kickoff_brt": "21:30"},
+        {"date": "2019-07-03", "kickoff_brt": "21:30"},
+        {"date": "2019-07-06", "kickoff_brt": "16:00"}
+      ]
+    },
+    {
+      "year": 2021,
+      "host": "Brazil",
+      "host_country_boost": true,
+      "note": "Moved to Brazil due to COVID. Originally Colombia/Argentina. Brazil lost final to Argentina.",
+      "brazil_matches": [
+        {"date": "2021-06-13", "kickoff_brt": "21:00", "opponent": "Venezuela", "stage": "Group"},
+        {"date": "2021-06-17", "kickoff_brt": "21:00", "opponent": "Peru", "stage": "Group"},
+        {"date": "2021-06-23", "kickoff_brt": "21:00", "opponent": "Colombia", "stage": "Group"},
+        {"date": "2021-06-27", "kickoff_brt": "21:00", "opponent": "Ecuador", "stage": "Group"},
+        {"date": "2021-07-02", "kickoff_brt": "21:00", "opponent": "Chile", "stage": "Quarter-final"},
+        {"date": "2021-07-05", "kickoff_brt": "21:00", "opponent": "Peru", "stage": "Semi-final"},
+        {"date": "2021-07-10", "kickoff_brt": "21:00", "opponent": "Argentina", "stage": "Final"}
+      ],
+      "other_match_dates": [
+        {"date": "2021-06-14", "kickoff_brt": "18:00"},
+        {"date": "2021-06-15", "kickoff_brt": "18:00"},
+        {"date": "2021-06-16", "kickoff_brt": "18:00"},
+        {"date": "2021-06-18", "kickoff_brt": "18:00"},
+        {"date": "2021-06-19", "kickoff_brt": "18:00"},
+        {"date": "2021-06-20", "kickoff_brt": "18:00"},
+        {"date": "2021-06-21", "kickoff_brt": "18:00"},
+        {"date": "2021-06-22", "kickoff_brt": "18:00"},
+        {"date": "2021-06-24", "kickoff_brt": "18:00"},
+        {"date": "2021-06-25", "kickoff_brt": "21:00"},
+        {"date": "2021-06-28", "kickoff_brt": "21:00"},
+        {"date": "2021-06-29", "kickoff_brt": "21:00"},
+        {"date": "2021-07-01", "kickoff_brt": "21:00"},
+        {"date": "2021-07-03", "kickoff_brt": "21:00"},
+        {"date": "2021-07-04", "kickoff_brt": "18:00"},
+        {"date": "2021-07-06", "kickoff_brt": "21:00"},
+        {"date": "2021-07-09", "kickoff_brt": "21:00"}
+      ]
+    },
+    {
+      "year": 2024,
+      "host": "USA",
+      "host_country_boost": false,
+      "note": "Brazil eliminated in QF by Uruguay on penalties",
+      "brazil_matches": [
+        {"date": "2024-06-24", "kickoff_brt": "22:00", "opponent": "Costa Rica", "stage": "Group"},
+        {"date": "2024-06-28", "kickoff_brt": "22:00", "opponent": "Paraguay", "stage": "Group"},
+        {"date": "2024-07-01", "kickoff_brt": "22:00", "opponent": "Colombia", "stage": "Group"},
+        {"date": "2024-07-06", "kickoff_brt": "22:00", "opponent": "Uruguay", "stage": "Quarter-final"}
+      ],
+      "other_match_dates": [
+        {"date": "2024-06-20", "kickoff_brt": "21:00"},
+        {"date": "2024-06-21", "kickoff_brt": "19:00"},
+        {"date": "2024-06-22", "kickoff_brt": "19:00"},
+        {"date": "2024-06-23", "kickoff_brt": "19:00"},
+        {"date": "2024-06-25", "kickoff_brt": "19:00"},
+        {"date": "2024-06-26", "kickoff_brt": "22:00"},
+        {"date": "2024-06-27", "kickoff_brt": "19:00"},
+        {"date": "2024-06-29", "kickoff_brt": "19:00"},
+        {"date": "2024-06-30", "kickoff_brt": "21:00"},
+        {"date": "2024-07-02", "kickoff_brt": "22:00"},
+        {"date": "2024-07-04", "kickoff_brt": "22:00"},
+        {"date": "2024-07-05", "kickoff_brt": "22:00"},
+        {"date": "2024-07-07", "kickoff_brt": "21:00"},
+        {"date": "2024-07-09", "kickoff_brt": "21:00"},
+        {"date": "2024-07-10", "kickoff_brt": "21:00"},
+        {"date": "2024-07-13", "kickoff_brt": "21:00"},
+        {"date": "2024-07-14", "kickoff_brt": "21:00"}
+      ]
+    }
+  ]
+}
